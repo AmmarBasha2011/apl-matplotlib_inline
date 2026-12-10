@@ -1,0 +1,20 @@
+{
+  "name": "matplotlib_inline",
+  "package": "matplotlib-inline",
+  "version": "1.0.0",
+  "title": "مكتبة matplotlib_inline للغة APL",
+  "description": "مكتبة matplotlib_inline للغة APL. كلمات عربية للغة APL تلف حزمة matplotlib_inline.",
+  "entry": "matplotlib_inline_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "matplotlib-inline"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "matplotlib_inline"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-matplotlib_inline"
+}
