@@ -3,12 +3,14 @@
   "package": "matplotlib-inline",
   "version": "1.0.0",
   "title": "مكتبة matplotlib_inline للغة APL",
-  "description": "مكتبة matplotlib_inline للغة APL. كلمات عربية للغة APL تلف حزمة matplotlib_inline.",
+  "description": "مكتبة matplotlib_inline للغة APL. كلمات عربية للغة APL تلف حزمة matplotlib_inline. matplotlib (~9 MB), ipython (~634 KB) is ours, not upstream's: the distribution's own metadata does not declare it and the import names it.",
   "entry": "matplotlib_inline_funcs.py",
   "license": "PSF-2.0",
   "python": ">=3.9",
   "requires": [
-    "matplotlib-inline"
+    "matplotlib-inline",
+    "matplotlib",
+    "ipython"
   ],
   "libraries": [],
   "keywords": [
