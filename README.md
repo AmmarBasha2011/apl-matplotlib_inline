@@ -1,3 +1,5 @@
+Last updated: 2026-12-10
+
 # مكتبة matplotlib_inline للغة APL
 
 مكتبة matplotlib_inline للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `matplotlib_inline`.
